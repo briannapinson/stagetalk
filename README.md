@@ -55,7 +55,7 @@ d
 
 Here's a walkthrough of implemented user stories:
 
-<img src='' />
+<img src='draftRoom.gif' />
 
 ## Notes
 
