@@ -1,0 +1,111 @@
+.heroImg {
+  width: 100%;
+  max-height: 300px;
+  object-fit: cover;
+  border-bottom: 1px solid var(--border);
+  display: block;
+}
+
+.body {
+  padding: 1.5rem;
+}
+
+.backBtn {
+  background: transparent;
+  border: none;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--muted);
+  cursor: pointer;
+  padding: 0;
+  margin-bottom: 1.5rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: color 0.15s;
+}
+
+.backBtn:hover {
+  color: var(--red);
+}
+
+.meta {
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 10px;
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: clamp(28px, 6vw, 48px);
+  letter-spacing: 3px;
+  line-height: 1.1;
+  margin-bottom: 1rem;
+  color: var(--ink);
+  font-weight: 400;
+}
+
+.content {
+  font-family: var(--font-serif);
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--ink);
+  margin-bottom: 1.5rem;
+  white-space: pre-wrap;
+}
+
+/* Upvote bar */
+.upvoteBar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border-top: 2px solid var(--border);
+  border-bottom: 1px solid var(--surface2);
+  padding: 12px 0;
+  margin-bottom: 1.5rem;
+}
+
+.upvoteBtn {
+  background: var(--ink);
+  color: var(--paper);
+  border: none;
+  padding: 8px 20px;
+  font-family: var(--font-display);
+  font-size: 18px;
+  letter-spacing: 2px;
+  cursor: pointer;
+  transition: background 0.15s;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.upvoteBtn:hover {
+  background: var(--red);
+}
+
+.voteNum {
+  font-family: var(--font-display);
+  font-size: 32px;
+  color: var(--red);
+  line-height: 1;
+}
+
+.voteWord {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--muted);
+}
+
+/* Actions */
+.actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 1.5rem;
+}

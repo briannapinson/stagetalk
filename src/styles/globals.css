@@ -1,0 +1,42 @@
+/* ── StageTalk Global Styles ── */
+
+:root {
+  --ink: #0d0d0d;
+  --paper: #f5f0e8;
+  --red: #c8382a;
+  --red-dark: #8a1f15;
+  --gold: #d4a017;
+  --muted: #7a7060;
+  --border: #2a2218;
+  --surface: #ede8dc;
+  --surface2: #e0d9cc;
+
+  --font-display: 'Bebas Neue', sans-serif;
+  --font-mono: 'DM Mono', monospace;
+  --font-serif: 'Crimson Pro', serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-mono);
+  background: var(--paper);
+  color: var(--ink);
+  min-height: 100vh;
+  font-size: 13px;
+}
+
+button {
+  cursor: pointer;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}

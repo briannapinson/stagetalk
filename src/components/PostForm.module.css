@@ -1,0 +1,7 @@
+.imgPreview {
+  width: 100%;
+  max-height: 160px;
+  object-fit: cover;
+  margin-top: 8px;
+  border: 1px solid var(--surface2);
+}

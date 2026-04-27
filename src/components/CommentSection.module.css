@@ -1,0 +1,79 @@
+.section {
+  margin-top: 1.5rem;
+}
+
+.heading {
+  font-family: var(--font-display);
+  font-size: 20px;
+  letter-spacing: 3px;
+  border-bottom: 2px solid var(--ink);
+  padding-bottom: 6px;
+  margin-bottom: 1rem;
+  font-weight: 400;
+}
+
+.empty {
+  color: var(--muted);
+  font-size: 12px;
+  letter-spacing: 1px;
+  margin-bottom: 1rem;
+}
+
+.comment {
+  border-left: 3px solid var(--surface2);
+  padding: 10px 12px;
+  margin-bottom: 10px;
+  background: var(--surface);
+  transition: border-left-color 0.15s;
+  overflow: hidden;
+}
+
+.comment:hover {
+  border-left-color: var(--red);
+}
+
+.deleteBtn {
+  float: right;
+  background: transparent;
+  border: none;
+  color: var(--muted);
+  font-size: 11px;
+  cursor: pointer;
+  font-family: var(--font-mono);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  transition: color 0.15s;
+}
+
+.deleteBtn:hover {
+  color: var(--red);
+}
+
+.author {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--red);
+  margin-bottom: 4px;
+}
+
+.text {
+  font-family: var(--font-serif);
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--ink);
+}
+
+.time {
+  font-size: 9px;
+  color: var(--muted);
+  margin-top: 4px;
+  letter-spacing: 1px;
+}
+
+.addArea {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  padding: 1rem;
+  margin-top: 1rem;
+}
